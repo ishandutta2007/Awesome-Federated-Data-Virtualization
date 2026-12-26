@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Virtual Tables (Palantir Foundry)](https://palantir.com)**  
-
-  Zero-copy data virtualization layer registering external Snowflake, BigQuery, Databricks, and S3/Iceberg tables directly inside Foundry and the operational Ontology without duplicating storage.
-
-
-
-- **[Starburst Galaxy](https://starburst.io)**  
-
-  Fully managed cloud data lakehouse and federated SQL virtualization platform powered by Trino featuring Warp Speed caching, cross-cloud governance, and 50+ enterprise connectors.
-
-
-
-- **[Dremio Cloud](https://dremio.com)**  
-
-  Self-service lakehouse and data virtualization platform built on Apache Arrow and Apache Iceberg offering semantic virtual datasets, Reflections acceleration, and zero-copy database joins.
-
-
-
-- **[Denodo Platform](https://denodo.com)**  
-
-  Industry-benchmark enterprise data virtualization and logical data fabric suite unifying relational databases, cloud warehouses, SaaS APIs, and mainframes with AI-assisted query optimization.
-
-
-
-- **[Trino (Enterprise / Managed Cloud Offerings)](https://trino.io)**  
-
-  Commercial managed offerings (Starburst, Amazon Athena, Alibaba EMR) built around the open-source Trino MPP SQL engine for interactive cross-source data virtualization.
-
-
-
-- **[Google BigQuery Omni](https://google.com)**  
-
-  Multi-cloud analytics and data virtualization service enabling enterprises to query and join AWS S3 and Azure Blob Storage data in place using standard BigQuery SQL.
-
-
-
-- **[Snowflake (External & Apache Iceberg Tables)](https://snowflake.com)**  
-
-  Cloud data platform supporting zero-copy querying across external cloud object stores, open Apache Iceberg catalogs, and cross-cloud Direct Data Sharing.
-
-
-
-- **[CData Virtuality & CData Connect Cloud](https://cdata.com)**  
-
-  Enterprise data virtualization and universal connectivity platform exposing 270+ SaaS, ERP, CRM, and NoSQL sources as virtualized SQL databases and OData/REST APIs.
-
-
-
-- **[Hasura DDN (Data Delivery Network)](https://hasura.io)**  
-
-  Next-generation federated GraphQL and semantic data delivery platform uniting PostgreSQL, MongoDB, SQL Server, Snowflake, and REST APIs into a single low-latency supergraph.
-
-
-
-- **[GraphQL Mesh (The Guild Platform)](https://the-guild.dev)**  
-
-  Enterprise-supported federated API virtualization gateway unifying REST/OpenAPI, gRPC, SOAP, GraphQL subgraphs, SQL databases, and Kafka streams into a single federated graph.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Google BigQuery Omni](https://google.com)** | Multi-cloud analytics and data virtualization service enabling enterprises to query and join AWS S3 and Azure Blob Storage data in place using standard BigQuery SQL. | **$6.25 / TiB** scanned (on-demand); active logical storage ~$0.023 / GiB/month | **Free Forever:** 1 TiB query data/month & 10 GiB active storage/month (BigQuery Sandbox) | **~$3.55T** market cap (~$471B TTM revenue, Alphabet) |
+| **[Trino (Enterprise / Managed Cloud Offerings)](https://trino.io)** | Commercial managed offerings (Amazon Athena, Starburst, Alibaba EMR) built around the open-source Trino MPP SQL engine for interactive cross-source data virtualization. | **$5.00 / TB** scanned (Amazon Athena on-demand, 10 MB min/query); Provisioned from ~$0.30/DPU-hr | **No SQL query free tier** on Athena (DDL & failed 0-byte queries free); Starburst Galaxy offers 3 forever-free clusters | **~$2.95T** market cap (Amazon; AWS ~$128.7B annual revenue) |
+| **[Palantir Virtual Tables (Palantir Foundry)](https://palantir.com)** | Zero-copy data virtualization layer registering external Snowflake, BigQuery, Databricks, and S3/Iceberg tables directly inside Foundry and the operational Ontology without duplicating storage. | **$250,000+ / year** (typical commercial entry-level contract) | **No self-serve free trial**; gated enterprise AIP Bootcamps / Discovery Pilots (scoping workshops) | **~$430B–$500B** market cap ($4.48B FY25 revenue) |
+| **[Snowflake (External & Apache Iceberg Tables)](https://snowflake.com)** | Cloud data platform supporting zero-copy querying across external cloud object stores, open Apache Iceberg catalogs, and cross-cloud Direct Data Sharing. | **$2.00 / credit** (Standard edition on-demand, AWS US East); Enterprise $3.00/credit | **30-day free trial** with **$400 in free usage credits** | **~$104B** market cap (~$4.68B+ annual revenue) |
+| **[Starburst Galaxy](https://starburst.io)** | Fully managed cloud data lakehouse and federated SQL virtualization platform powered by Trino featuring Warp Speed caching, cross-cloud governance, and 50+ enterprise connectors. | **$0.50 / credit** (Pro tier); Enterprise $0.75/credit | **Free Forever:** Up to 3 forever-free clusters; **30-day free trial** with **$500 in compute credits** | **$3.4B** peak valuation ($100M+ ARR) |
+| **[Denodo Platform](https://denodo.com)** | Industry-benchmark enterprise data virtualization and logical data fabric suite unifying relational databases, cloud warehouses, SaaS APIs, and mainframes with AI-assisted query optimization. | **Hourly PAYG** via AWS/Azure/GCP marketplaces or volume-based Team/Enterprise tiers (quoted by GB processed) | **30-day free trial** (Professional / Denodo Agora cloud) + free Developer evaluation tier | **Private Unicorn** (~$150M–$290M est. ARR) |
+| **[Hasura DDN (Data Delivery Network)](https://hasura.io)** | Next-generation federated GraphQL and semantic data delivery platform uniting PostgreSQL, MongoDB, SQL Server, Snowflake, and REST APIs into a single low-latency supergraph. | **$5 / active model / month** (models with ≥1,000 hits/month) | **Free Forever:** $0 hosted API data layer for individual/small-scale projects (connector compute $0.075/vCPU-hr if scaled) | **$1.0B** valuation ($40M+ est. ARR) |
+| **[CData Virtuality & CData Connect Cloud](https://cdata.com)** | Enterprise data virtualization and universal connectivity platform exposing 270+ SaaS, ERP, CRM, and NoSQL sources as virtualized SQL databases and OData/REST APIs. | **~$7,500+ / year** (Connect Cloud SMB) / **~$9,600+ / year** (Data Virtuality core baseline) | **No open self-serve free trial**; gated sales demos, POCs, and developer-tier access | **$800M+** valuation ($100M est. ARR) |
+| **[Dremio Cloud](https://dremio.com)** | Self-service lakehouse and data virtualization platform built on Apache Arrow and Apache Iceberg offering semantic virtual datasets, Reflections acceleration, and zero-copy database joins. | **$0.20 / DCU** (Dremio Compute Unit, billed per second, 60s min) | **30-day free trial** with **$400 in credits** (no credit card required) | **~$600M (€515M)** SAP acquisition ($2B peak 2022 valuation; $40M–$66M est. ARR) |
+| **[GraphQL Mesh (The Guild Platform)](https://the-guild.dev)** | Enterprise-supported federated API virtualization gateway unifying REST/OpenAPI, gRPC, SOAP, GraphQL subgraphs, SQL databases, and Kafka streams into a single federated graph. | **$20 / month** (GraphQL Hive Pro, includes 1M operations; +$10 per additional 1M ops) | **Free Forever:** Hobby tier ($0, unlimited seats/projects, **1M operations/month**, 7-day retention) | **Private Collective** (undisclosed valuation/ARR) |
 
 
 
