@@ -6,7 +6,7 @@
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Federated-Data-Virtualization/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Federated-Data-Virtualization/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Federated-Data-Virtualization?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Federated-Data-Virtualization/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Federated-Data-Virtualization?style=flat-square&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follww" /></a>
 </p>
 
@@ -58,76 +58,76 @@ The global **Data Virtualization** market is valued at approximately **$6.24B–
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[DuckDB (`duckdb/duckdb`)](https://github.com/duckdb/duckdb)** <a href="https://github.com/duckdb/duckdb/stargazers"><img src="https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white" alt="GitHub stars"></a>  
+- **[DuckDB (`duckdb/duckdb`)](https://github.com/duckdb/duckdb)** <a href="https://github.com/duckdb/duckdb/stargazers"><img src="https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white" alt="GitHub_Stars"></a>  
   Ultra-fast, in-process open-source analytical SQL engine featuring native extensions to mount and join live PostgreSQL, MySQL, SQLite, S3 Parquet, Iceberg, and Delta tables in place without ETL.
 
-- **[Polars (`pola-rs/polars`)](https://github.com/pola-rs/polars)** <a href="https://github.com/pola-rs/polars/stargazers"><img src="https://img.shields.io/github/stars/pola-rs/polars?style=social&color=white" alt="GitHub stars"></a>  
+- **[Polars (`pola-rs/polars`)](https://github.com/pola-rs/polars)** <a href="https://github.com/pola-rs/polars/stargazers"><img src="https://img.shields.io/github/stars/pola-rs/polars?style=social&color=white" alt="GitHub_Stars"></a>  
   Blazingly fast multi-threaded DataFrame and SQL query engine written in Rust with lazy evaluation and zero-copy Arrow streaming across Parquet, Iceberg, Delta Lake, and cloud object stores.
 
-- **[MindsDB (`mindsdb/mindsdb`)](https://github.com/mindsdb/mindsdb)** <a href="https://github.com/mindsdb/mindsdb/stargazers"><img src="https://img.shields.io/github/stars/mindsdb/mindsdb?style=social&color=white" alt="GitHub stars"></a>  
+- **[MindsDB (`mindsdb/mindsdb`)](https://github.com/mindsdb/mindsdb)** <a href="https://github.com/mindsdb/mindsdb/stargazers"><img src="https://img.shields.io/github/stars/mindsdb/mindsdb?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source AI data virtualization platform connecting 200+ databases, SaaS applications, and vector stores into a unified virtual SQL/AI layer for cross-source queries and predictive models.
 
-- **[Hasura GraphQL Engine (`hasura/graphql-engine`)](https://github.com/hasura/graphql-engine)** <a href="https://github.com/hasura/graphql-engine/stargazers"><img src="https://img.shields.io/github/stars/hasura/graphql-engine?style=social&color=white" alt="GitHub stars"></a>  
+- **[Hasura GraphQL Engine (`hasura/graphql-engine`)](https://github.com/hasura/graphql-engine)** <a href="https://github.com/hasura/graphql-engine/stargazers"><img src="https://img.shields.io/github/stars/hasura/graphql-engine?style=social&color=white" alt="GitHub_Stars"></a>  
   Popular open-source engine generating instant, low-latency GraphQL APIs with Remote Joins across PostgreSQL, SQL Server, BigQuery, and custom REST/GraphQL endpoints.
 
-- **[Cube (`cube-js/cube`)](https://github.com/cube-js/cube)** <a href="https://github.com/cube-js/cube/stargazers"><img src="https://img.shields.io/github/stars/cube-js/cube?style=social&color=white" alt="GitHub stars"></a>  
+- **[Cube (`cube-js/cube`)](https://github.com/cube-js/cube)** <a href="https://github.com/cube-js/cube/stargazers"><img src="https://img.shields.io/github/stars/cube-js/cube?style=social&color=white" alt="GitHub_Stars"></a>  
   Leading open-source universal semantic layer virtualizing business metrics, dimensional models, and intelligent pre-aggregations across multiple underlying SQL warehouses behind SQL/REST/GraphQL APIs.
 
-- **[Presto (`prestodb/presto`)](https://github.com/prestodb/presto)** <a href="https://github.com/prestodb/presto/stargazers"><img src="https://img.shields.io/github/stars/prestodb/presto?style=social&color=white" alt="GitHub stars"></a>  
+- **[Presto (`prestodb/presto`)](https://github.com/prestodb/presto)** <a href="https://github.com/prestodb/presto/stargazers"><img src="https://img.shields.io/github/stars/prestodb/presto?style=social&color=white" alt="GitHub_Stars"></a>  
   Battle-tested Linux Foundation open-source distributed SQL engine originally created at Meta for low-latency federated virtualization across petabyte lakes and operational databases.
 
-- **[Apache Doris (`apache/doris`)](https://github.com/apache/doris)** <a href="https://github.com/apache/doris/stargazers"><img src="https://img.shields.io/github/stars/apache/doris?style=social&color=white" alt="GitHub stars"></a>  
+- **[Apache Doris (`apache/doris`)](https://github.com/apache/doris)** <a href="https://github.com/apache/doris/stargazers"><img src="https://img.shields.io/github/stars/apache/doris?style=social&color=white" alt="GitHub_Stars"></a>  
   High-performance open-source vectorized MPP analytical database featuring Multi-Catalog virtualization to query and join Iceberg, Hive, Hudi, MySQL, PostgreSQL, and Oracle tables at sub-second speed.
 
-- **[Trino (`trinodb/trino`)](https://github.com/trinodb/trino)** <a href="https://github.com/trinodb/trino/stargazers"><img src="https://img.shields.io/github/stars/trinodb/trino?style=social&color=white" alt="GitHub stars"></a>  
+- **[Trino (`trinodb/trino`)](https://github.com/trinodb/trino)** <a href="https://github.com/trinodb/trino/stargazers"><img src="https://img.shields.io/github/stars/trinodb/trino?style=social&color=white" alt="GitHub_Stars"></a>  
   Flagship open-source distributed MPP SQL query engine enabling virtualized views and cross-source joins across PostgreSQL, MySQL, MongoDB, Iceberg, Delta Lake, Kafka, Elasticsearch, and S3.
 
-- **[Open Policy Agent (`open-policy-agent/opa`)](https://github.com/open-policy-agent/opa)** <a href="https://github.com/open-policy-agent/opa/stargazers"><img src="https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white" alt="GitHub stars"></a>  
+- **[Open Policy Agent (`open-policy-agent/opa`)](https://github.com/open-policy-agent/opa)** <a href="https://github.com/open-policy-agent/opa/stargazers"><img src="https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white" alt="GitHub_Stars"></a>  
   General-purpose open-source policy engine enforcing fine-grained authorization, row-level filtering, and dynamic column masking across virtualized Trino, Presto, and API views.
 
-- **[StarRocks (`StarRocks/starrocks`)](https://github.com/StarRocks/starrocks)** <a href="https://github.com/StarRocks/starrocks/stargazers"><img src="https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white" alt="GitHub stars"></a>  
+- **[StarRocks (`StarRocks/starrocks`)](https://github.com/StarRocks/starrocks)** <a href="https://github.com/StarRocks/starrocks/stargazers"><img src="https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white" alt="GitHub_Stars"></a>  
   Next-generation open-source vectorized MPP analytical engine featuring Multi-Catalog virtualization to query and join Iceberg, Hive, Hudi, and JDBC sources without data ingestion.
 
-- **[Apache DataFusion (`apache/datafusion`)](https://github.com/apache/datafusion)** <a href="https://github.com/apache/datafusion/stargazers"><img src="https://img.shields.io/github/stars/apache/datafusion?style=social&color=white" alt="GitHub stars"></a>  
+- **[Apache DataFusion (`apache/datafusion`)](https://github.com/apache/datafusion)** <a href="https://github.com/apache/datafusion/stargazers"><img src="https://img.shields.io/github/stars/apache/datafusion?style=social&color=white" alt="GitHub_Stars"></a>  
   Extensible, high-performance open-source query execution engine written in Rust using Apache Arrow—serving as the core building block for custom federated SQL and virtualization systems.
 
-- **[Apache Iceberg (`apache/iceberg`)](https://github.com/apache/iceberg)** <a href="https://github.com/apache/iceberg/stargazers"><img src="https://img.shields.io/github/stars/apache/iceberg?style=social&color=white" alt="GitHub stars"></a>  
+- **[Apache Iceberg (`apache/iceberg`)](https://github.com/apache/iceberg)** <a href="https://github.com/apache/iceberg/stargazers"><img src="https://img.shields.io/github/stars/apache/iceberg?style=social&color=white" alt="GitHub_Stars"></a>  
   Open table format for huge analytic datasets enabling zero-copy multi-engine virtualization across Trino, Spark, Flink, DuckDB, Snowflake, and BigQuery.
 
-- **[Steampipe (`turbot/steampipe`)](https://github.com/turbot/steampipe)** <a href="https://github.com/turbot/steampipe/stargazers"><img src="https://img.shields.io/github/stars/turbot/steampipe?style=social&color=white" alt="GitHub stars"></a>  
+- **[Steampipe (`turbot/steampipe`)](https://github.com/turbot/steampipe)** <a href="https://github.com/turbot/steampipe/stargazers"><img src="https://img.shields.io/github/stars/turbot/steampipe?style=social&color=white" alt="GitHub_Stars"></a>  
   Developer-favorite open-source CLI and PostgreSQL FDW virtualization server exposing 140+ live cloud, SaaS, and DevOps APIs (AWS, GitHub, Kubernetes, Okta, Jira, Slack) as queryable SQL tables.
 
-- **[Ibis (`ibis-project/ibis`)](https://github.com/ibis-project/ibis)** <a href="https://github.com/ibis-project/ibis/stargazers"><img src="https://img.shields.io/github/stars/ibis-project/ibis?style=social&color=white" alt="GitHub stars"></a>  
+- **[Ibis (`ibis-project/ibis`)](https://github.com/ibis-project/ibis)** <a href="https://github.com/ibis-project/ibis/stargazers"><img src="https://img.shields.io/github/stars/ibis-project/ibis?style=social&color=white" alt="GitHub_Stars"></a>  
   Portable Python dataframe library that compiles unified expressions to 20+ backends (DuckDB, Trino, Polars, BigQuery, Snowflake, PostgreSQL) for federated analytics.
 
-- **[Apache Calcite (`apache/calcite`)](https://github.com/apache/calcite)** <a href="https://github.com/apache/calcite/stargazers"><img src="https://img.shields.io/github/stars/apache/calcite?style=social&color=white" alt="GitHub stars"></a>  
+- **[Apache Calcite (`apache/calcite`)](https://github.com/apache/calcite)** <a href="https://github.com/apache/calcite/stargazers"><img src="https://img.shields.io/github/stars/apache/calcite?style=social&color=white" alt="GitHub_Stars"></a>  
   Industry-standard open-source dynamic data management and SQL query optimization framework providing cost-based federated query planning, predicate pushdowns, and adapters across dozens of sources.
 
-- **[GraphQL Mesh (`ardatan/graphql-mesh`)](https://github.com/ardatan/graphql-mesh)** <a href="https://github.com/ardatan/graphql-mesh/stargazers"><img src="https://img.shields.io/github/stars/ardatan/graphql-mesh?style=social&color=white" alt="GitHub stars"></a>  
+- **[GraphQL Mesh (`ardatan/graphql-mesh`)](https://github.com/ardatan/graphql-mesh)** <a href="https://github.com/ardatan/graphql-mesh/stargazers"><img src="https://img.shields.io/github/stars/ardatan/graphql-mesh?style=social&color=white" alt="GitHub_Stars"></a>  
   Leading open-source federated API virtualization framework unifying REST, OpenAPI/Swagger, gRPC, SOAP/WSDL, SQL databases, and Kafka topics behind a single type-safe GraphQL schema.
 
-- **[Apache Drill (`apache/drill`)](https://github.com/apache/drill)** <a href="https://github.com/apache/drill/stargazers"><img src="https://img.shields.io/github/stars/apache/drill?style=social&color=white" alt="GitHub stars"></a>  
+- **[Apache Drill (`apache/drill`)](https://github.com/apache/drill)** <a href="https://github.com/apache/drill/stargazers"><img src="https://img.shields.io/github/stars/apache/drill?style=social&color=white" alt="GitHub_Stars"></a>  
   Schema-free open-source SQL virtualization engine engineered for ad-hoc exploration and joins across self-describing JSON/Parquet files, MongoDB, HBase, Kafka, and RDBMS sources.
 
-- **[Dremio OSS (`dremio/dremio-oss`)](https://github.com/dremio/dremio-oss)** <a href="https://github.com/dremio/dremio-oss/stargazers"><img src="https://img.shields.io/github/stars/dremio/dremio-oss?style=social&color=white" alt="GitHub stars"></a>  
+- **[Dremio OSS (`dremio/dremio-oss`)](https://github.com/dremio/dremio-oss)** <a href="https://github.com/dremio/dremio-oss/stargazers"><img src="https://img.shields.io/github/stars/dremio/dremio-oss?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source edition of Dremio's Arrow-native SQL lakehouse engine enabling virtual datasets, cross-source joins, and Apache Iceberg table management.
 
-- **[WunderGraph Cosmo (`wundergraph/cosmo`)](https://github.com/wundergraph/cosmo)** <a href="https://github.com/wundergraph/cosmo/stargazers"><img src="https://img.shields.io/github/stars/wundergraph/cosmo?style=social&color=white" alt="GitHub stars"></a>  
+- **[WunderGraph Cosmo (`wundergraph/cosmo`)](https://github.com/wundergraph/cosmo)** <a href="https://github.com/wundergraph/cosmo/stargazers"><img src="https://img.shields.io/github/stars/wundergraph/cosmo?style=social&color=white" alt="GitHub_Stars"></a>  
   High-performance open-source GraphQL Federation router and schema registry unifying distributed microservice subgraphs, REST APIs, and event streams into a single governed enterprise supergraph.
 
-- **[Apache Ranger (`apache/ranger`)](https://github.com/apache/ranger)** <a href="https://github.com/apache/ranger/stargazers"><img src="https://img.shields.io/github/stars/apache/ranger?style=social&color=white" alt="GitHub stars"></a>  
+- **[Apache Ranger (`apache/ranger`)](https://github.com/apache/ranger)** <a href="https://github.com/apache/ranger/stargazers"><img src="https://img.shields.io/github/stars/apache/ranger?style=social&color=white" alt="GitHub_Stars"></a>  
   Centralized open-source security and governance framework providing fine-grained row-level filtering, column masking, and RBAC policies across Trino, Presto, and Hadoop/Iceberg lakes.
 
-- **[Ontop (`ontop/ontop`)](https://github.com/ontop/ontop)** <a href="https://github.com/ontop/ontop/stargazers"><img src="https://img.shields.io/github/stars/ontop/ontop?style=social&color=white" alt="GitHub stars"></a>  
+- **[Ontop (`ontop/ontop`)](https://github.com/ontop/ontop)** <a href="https://github.com/ontop/ontop/stargazers"><img src="https://img.shields.io/github/stars/ontop/ontop?style=social&color=white" alt="GitHub_Stars"></a>  
   Premier open-source Ontology-Based Data Access (OBDA) and semantic data virtualization engine (Stardog virtual-graph alternative) translating SPARQL queries over W3C OWL ontologies into live SQL.
 
-- **[GlareDB (`GlareDB/glaredb`)](https://github.com/GlareDB/glaredb)** <a href="https://github.com/GlareDB/glaredb/stargazers"><img src="https://img.shields.io/github/stars/GlareDB/glaredb?style=social&color=white" alt="GitHub stars"></a>  
+- **[GlareDB (`GlareDB/glaredb`)](https://github.com/GlareDB/glaredb)** <a href="https://github.com/GlareDB/glaredb/stargazers"><img src="https://img.shields.io/github/stars/GlareDB/glaredb?style=social&color=white" alt="GitHub_Stars"></a>  
   Modern open-source SQL database written in Rust designed specifically for hybrid data virtualization—joining PostgreSQL, BigQuery, Snowflake, MongoDB, and Parquet files in one query.
 
-- **[Apollo Router (`apollographql/router`)](https://github.com/apollographql/router)** <a href="https://github.com/apollographql/router/stargazers"><img src="https://img.shields.io/github/stars/apollographql/router?style=social&color=white" alt="GitHub stars"></a>  
+- **[Apollo Router (`apollographql/router`)](https://github.com/apollographql/router)** <a href="https://github.com/apollographql/router/stargazers"><img src="https://img.shields.io/github/stars/apollographql/router?style=social&color=white" alt="GitHub_Stars"></a>  
   High-performance Rust-based GraphQL Federation runtime routing and composing queries across distributed subgraphs into a unified supergraph API.
 
-- **[Supabase Wrappers (`supabase/wrappers`)](https://github.com/supabase/wrappers)** <a href="https://github.com/supabase/wrappers/stargazers"><img src="https://img.shields.io/github/stars/supabase/wrappers?style=social&color=white" alt="GitHub stars"></a>  
+- **[Supabase Wrappers (`supabase/wrappers`)](https://github.com/supabase/wrappers)** <a href="https://github.com/supabase/wrappers/stargazers"><img src="https://img.shields.io/github/stars/supabase/wrappers?style=social&color=white" alt="GitHub_Stars"></a>  
   Modern open-source Rust framework for building PostgreSQL Foreign Data Wrappers with pre-built virtual connectors for Stripe, Firebase, BigQuery, ClickHouse, Airtable, S3, and Redis.
 
 ## ⭐ Star History
@@ -149,4 +149,4 @@ Contributions are welcome! Please open a Pull Request to add or update SaaS plat
 
 ## ⚖️ Disclaimer
 
-Pricing, free tier limits, valuations, and GitHub star counts are based on publicly available information at the time of writing and may change over time. Always verify current terms on each vendor's official website.
+Pricing, free tier limits, valuations, and GitHub Stars_Counts are based on publicly available information at the time of writing and may change over time. Always verify current terms on each vendor's official website.
